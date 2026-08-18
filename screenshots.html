@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Our Screenshots</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="floating-hearts" aria-hidden="true">
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>✦</span>
+    <span>♡</span>
+  </div>
+
+  <main class="site">
+
+    <section class="page active">
+
+      <a class="text-button page-back" href="timeline.html">
+        ← back
+      </a>
+
+      <div class="tiny-label"></div>
+
+      <h2>
+        I wanted to attach these screenshots that i found are cute
+        (like this Sodabutti🤓)
+      </h2>
+
+      <p class="subtitle">
+        Click panni paaru
+      </p>
+
+
+      <div class="polaroid-grid">
+
+        <!-- Screenshot 1 -->
+        <button class="polaroid rotate-left" data-modal="s1">
+          <div class="photo-placeholder">
+            <span>👻</span>
+            <small>click me</small>
+          </div>
+
+          <span>this one 😭</span>
+        </button>
+
+
+        <!-- Screenshot 2 -->
+        <button class="polaroid rotate-right" data-modal="s2">
+          <div class="photo-placeholder">
+            <span>🤭</span>
+            <small>click me</small>
+          </div>
+
+          <span>you actually said this</span>
+        </button>
+
+
+        <!-- Screenshot 3 -->
+        <button class="polaroid rotate-small" data-modal="s3">
+          <div class="photo-placeholder">
+            <span>👀</span>
+            <small>click me</small>
+          </div>
+
+          <span>the first hint 🤨</span>
+        </button>
+
+
+        <!-- Screenshot 4 -->
+        <button class="polaroid rotate-right" data-modal="s4">
+          <div class="photo-placeholder">
+            <span>🧐</span>
+            <small>click me</small>
+          </div>
+
+          <span>our interests hehe</span>
+        </button>
+
+
+        <!-- Screenshot 5 -->
+        <button class="polaroid rotate-left" data-modal="s5">
+          <div class="photo-placeholder">
+            <span>🐉</span>
+            <small>click me</small>
+          </div>
+
+          <span>this was so us 😭</span>
+        </button>
+
+
+        <!-- Screenshot 6 -->
+        <button class="polaroid rotate-small" data-modal="s6">
+          <div class="photo-placeholder">
+            <span>🧸</span>
+            <small>click me</small>
+          </div>
+
+          <span>this one ♡</span>
+        </button>
+
+
+        <!-- Screenshot 7 -->
+        <button class="polaroid rotate-right" data-modal="s7">
+          <div class="photo-placeholder">
+            <span>❤️</span>
+            <small>click me</small>
+          </div>
+
+          <span>I'll never forget this</span>
+        </button>
+
+
+        <!-- Screenshot 8 -->
+        <button class="polaroid rotate-left" data-modal="s8">
+          <div class="photo-placeholder">
+            <span>💗</span>
+            <small>click me</small>
+          </div>
+
+          <span>and this one too</span>
+        </button>
+
+      </div>
+
+
+      <a class="text-button" href="bouquet.html">
+        there's more →
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- Image popup -->
+
+  <div class="modal" id="modal" aria-hidden="true">
+
+    <div class="modal-backdrop"></div>
+
+    <div class="modal-card">
+
+      <button
+        class="modal-close"
+        aria-label="Close"
+      >
+        ×
+      </button>
+
+      <div id="modalContent"></div>
+
+    </div>
+
+  </div>
+
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>

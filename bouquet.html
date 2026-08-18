@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flowers For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="floating-hearts" aria-hidden="true">
+    <span>♡</span><span>♥</span><span>♡</span><span>✦</span><span>♡</span>
+  </div>
+  <main class="site">
+    <section class="page active">
+      <a class="text-button page-back" href="screenshots.html">← back</a>
+      
+      <div class="tiny-label"></div>
+      <h2>Konjom innaiki special ah I wanted to give you some flowers.</h2>
+      <p class="flower-hint">Bouquet normal ah kudupen but go ahead and click on each of these flowers<br> Ammu</p>
+      <div class="bouquet-wrap">
+        <div class="bouquet" id="bouquet">
+          <button class="flower flower-1" data-modal="f1" aria-label="Flower one">🌷</button>
+          <button class="flower flower-2" data-modal="f2" aria-label="Flower two">🌸</button>
+          <button class="flower flower-3" data-modal="f3" aria-label="Flower three">🌹</button>
+          <button class="flower flower-4" data-modal="f4" aria-label="Flower four">🌻</button>
+          <button class="flower flower-5" data-modal="f5" aria-label="Flower five">🌼</button>
+          <div class="bouquet-paper">for my precious lil Babyy♡</div>
+        </div>
+      </div>
+      <p class="flower-hint">there are little notes hidden in there...</p>
+    
+      <a class="text-button" href="final.html">one last little thing cheriya, click pannu →</a>
+    </section>
+  </main>
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <button class="modal-close" aria-label="Close">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>

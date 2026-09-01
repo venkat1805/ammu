@@ -532,3 +532,45 @@ h3 {
     transition-duration: .01ms !important;
   }
 }
+
+.countdown-box{
+    margin:30px 0;
+    text-align:center;
+}
+
+.countdown-title{
+    color:var(--muted);
+    margin-bottom:18px;
+    font-size:1rem;
+}
+
+#countdown{
+    display:flex;
+    justify-content:center;
+    gap:16px;
+    flex-wrap:wrap;
+}
+
+.time-box{
+    width:85px;
+    padding:14px 10px;
+    border-radius:18px;
+    background:rgba(255,250,247,.8);
+    border:1px solid var(--line);
+    box-shadow:0 8px 18px rgba(0,0,0,.06);
+}
+
+.time-box span{
+    display:block;
+    font-family:var(--hand);
+    font-size:2.5rem;
+    color:var(--dark-pink);
+    line-height:1;
+}
+
+.time-box small{
+    color:var(--muted);
+    text-transform:uppercase;
+    font-size:.72rem;
+    letter-spacing:.08em;
+}

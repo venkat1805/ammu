@@ -88,6 +88,36 @@
       <p class="lead">
         I wanted to make you something small for this hehee<br>
       </p>
+      <div class="countdown-box">
+
+      <p class="countdown-title">
+        Only this much longer until I finally get to see you 🥹
+      </p>
+
+      <div id="countdown">
+
+        <div class="time-box">
+          <span id="days">0</span>
+          <small>Days</small>
+        </div>
+
+        <div class="time-box">
+          <span id="hours">00</span>
+          <small>Hours</small>
+        </div>
+
+        <div class="time-box">
+          <span id="minutes">00</span>
+          <small>Minutes</small>
+        </div>
+
+        <div class="time-box">
+          <span id="seconds">00</span>
+          <small>Seconds</small>
+        </div>
+
+    </div>
+
 
       <button
         class="cute-button"
@@ -116,7 +146,53 @@
     </div>
 
   </div>
+  <script>
 
+    const targetDate = new Date("2026-09-02T13:00:00").getTime();
+    // CHANGE THIS ↑
+    // Format:
+    // YYYY-MM-DDTHH:MM:SS
+
+    function updateCountdown(){
+
+        const now = new Date().getTime();
+
+        const distance = targetDate - now;
+
+        if(distance <= 0){
+
+            document.getElementById("countdown").innerHTML =
+            "<h2>YAYYY!! We're finally meeting tommorow❤️</h2>";
+
+            return;
+        }
+
+        const days = Math.floor(distance/(1000*60*60*24));
+
+        const hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+
+        const minutes = Math.floor((distance%(1000*60*60))/(1000*60));
+
+        const seconds = Math.floor((distance%(1000*60))/1000);
+
+        document.getElementById("days").innerText = days;
+
+        document.getElementById("hours").innerText =
+            String(hours).padStart(2,"0");
+
+        document.getElementById("minutes").innerText =
+            String(minutes).padStart(2,"0");
+
+        document.getElementById("seconds").innerText =
+            String(seconds).padStart(2,"0");
+
+    }
+
+    updateCountdown();
+
+    setInterval(updateCountdown,1000);
+
+  </script>
   <script src="js/script.js"></script>
 
 </body>
